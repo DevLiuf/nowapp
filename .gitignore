@@ -1,0 +1,46 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+build/
+coverage/
+.dart_tool/**
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# iOS
+nowapp/ios/Pods/
+nowapp/ios/.symlinks/
+nowapp/ios/Flutter/ephemeral/
+nowapp/ios/Flutter/App.framework
+nowapp/ios/Flutter/Flutter.framework
+nowapp/ios/Flutter/Flutter.podspec
+
+# Android
+nowapp/android/.gradle/
+nowapp/android/app/build/
+nowapp/android/build/
+
+# Web ephemeral
+nowapp/web/.dart_tool/
+
+# Generated
+nowapp/**/GeneratedPluginRegistrant.*
+
+# Others
+.pub/
+ENV/
+.env
+*.lock
+
+# Artifacts
+*.apk
+*.ipa
+nowapp/*.apk
